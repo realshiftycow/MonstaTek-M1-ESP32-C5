@@ -37,8 +37,6 @@ esp-idf/
 # Module info backups
 module_info_backup.json
 
-# AI assistant working files
-.claude/
 
 # Doc build artifacts
 docs/_build/
