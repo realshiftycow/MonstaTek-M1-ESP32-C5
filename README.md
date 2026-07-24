@@ -1,3 +1,9 @@
+> ⚠️ **RETIRED — Monstatek M1 fork.** This experimental ESP-AT build for the Monstatek M1
+> is no longer maintained. The M1's ESP32-C6 now uses the native **brain** firmware
+> ([m1-esp32-brain](https://github.com/bedge117/m1-esp32-brain)) for C3, and genuine stock
+> uses ESP-Hosted. This ESP-AT build is **not** compatible with either — don't flash it.
+> See the [compatibility reference](https://github.com/bedge117/M1/blob/main/COMPATIBILITY.md).
+
 # ESP-AT
 [![Documentation Version](./docs/_static/at_doc_latest.svg)](https://docs.espressif.com/projects/esp-at/en/latest/)
 
